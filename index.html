@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Static Website on AWS S3 | Zaid</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #232F3E 0%, #131A22 100%);
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .container {
+      max-width: 600px;
+      text-align: center;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 50px 40px;
+      backdrop-filter: blur(10px);
+    }
+    .badge {
+      display: inline-block;
+      background: #FF9900;
+      color: #131A22;
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 10px;
+    }
+    p.subtitle {
+      color: #cfd8e3;
+      font-size: 1.05rem;
+      margin-bottom: 30px;
+    }
+    .details {
+      text-align: left;
+      background: rgba(0,0,0,0.25);
+      border-radius: 8px;
+      padding: 20px 25px;
+      font-size: 0.95rem;
+      line-height: 1.8;
+    }
+    .details span {
+      color: #FF9900;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 25px;
+      font-size: 0.85rem;
+      color: #8a97a8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">AWS S3 STATIC HOSTING</span>
+    <h1>Hello, the website is live! 🚀</h1>
+    <p class="subtitle">This page is hosted directly from an Amazon S3 bucket — no servers involved.</p>
+    <div class="details">
+      <p><span>Service:</span> Amazon S3 (Static Website Hosting)</p>
+      <p><span>Deployed by:</span> Zaid</p>
+      <p><span>Task:</span> Cloud Computing Internship — Host a Static Website using S3</p>
+      <p><span>Status:</span> ✅ Successfully deployed</p>
+    </div>
+    <footer>Built and deployed as part of a cloud computing internship task.</footer>
+  </div>
+</body>
+</html>
